@@ -1,0 +1,6 @@
+# Rencana lingkungan inferensi. Kompatibilitas kode DF40 dan CPU/GPU belum diuji.
+-r requirements.txt
+torch
+torchvision
+opencv-python
+# Versi, varian CUDA, dan dependensi tambahan ditentukan setelah pemeriksaan bobot.

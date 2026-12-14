@@ -1,4 +1,4 @@
-# Python
+# Python dan lingkungan lokal
 __pycache__/
 *.py[cod]
 *$py.class
@@ -7,38 +7,81 @@ venv/
 env/
 .pytest_cache/
 .mypy_cache/
-
-# Jupyter
 .ipynb_checkpoints/
+.env
+.env.*
+*.key
+*.pem
+*.log
 
-# Raw Datasets, Videos, Images & Model Weights (DO NOT COMMIT)
+# Data terbatas, salinan kerja, identitas, dan bobot
+private/
+local/
 data/
 datasets/
 weights/
 checkpoints/
+runs/
+outputs/
 *.mp4
 *.avi
 *.mkv
 *.mov
+*.webm
+*.m4v
+*.mpg
 *.jpg
 *.jpeg
 *.png
-!results/figures/*.png
+*.bmp
+*.webp
+*.wav
+*.mp3
+*.flac
 *.pth
 *.pt
 *.ckpt
 *.onnx
 *.safetensors
 *.bin
+*.npy
+*.npz
+*.pkl
+*.parquet
 *.zip
+*.7z
+*.rar
 *.tar
 *.tar.gz
+*.csv
+*.tsv
+*.jsonl
+*.local.*
 
-# Environment & Secrets
-.env
-.env.*
+# Hanya spesifikasi dan templat kosong yang dibagikan secara bawaan.
+/configs/*
+!/configs/.gitkeep
+!/configs/experiment_config.yaml
+!/configs/model_cards.json
+!/configs/method_map.csv
+/manifests/*
+!/manifests/.gitkeep
+!/manifests/README.md
+!/manifests/verification.template.csv
+!/manifests/videos.template.csv
+!/manifests/scores.template.csv
+!/manifests/exclusions.template.csv
+!/manifests/run.template.json
+/results/*
+!/results/README.md
+!/results/tables/
+!/results/figures/
+/results/tables/*
+/results/figures/*
+!/results/tables/.gitkeep
+!/results/figures/.gitkeep
 
-# OS & Editor
+# Sistem operasi dan penyunting
 .DS_Store
 Thumbs.db
 desktop.ini

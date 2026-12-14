@@ -1,0 +1,97 @@
+# Rancangan untuk Modul 06, 07, 08 dan 11. Angka sampel merupakan target sebelum seleksi.
+protocol: "1C"
+stage: planning
+seed: 42
+detectors: [A1, A2]
+reserve_only: [B1]
+data:
+  primary: Celeb-DF++
+  split_percent: {train: 0, validation: 0, test: 100}
+  shared_real: 178
+  fake: 4900
+  total_per_quality: 5078
+  excluded_method: Celeb-DF
+  exposure_basis: detector_training_and_tuning
+  unknown_exposure: exclude
+  disjoint_by: [source_video, source_subject, target_subject]
+  unresolved_overlap: defer
+  external:
+    name: Deepfake-Eval-2024
+    enabled: false
+    use: external_evaluation_only
+    visual_labels: [real, fake]
+    include_in_rq: false
+
+# X1 dan X2. Status bergantung pada bobot. FR dan TF hanya pembanding tambahan.
+groups:
+  FS_seen:   {methods: 5, fake_per_method: 200, role: baseline}
+  FS_unseen: {methods: 2, fake_per_method: 200, role: primary}
+  FR_unseen: {methods: 7, fake_per_method: 200, role: supplementary}
+  TF_unseen: {methods: 7, fake_per_method: 300, role: supplementary}
+# X3. Versi asli tidak diberi kompresi tambahan.
+qualities: [original, c35, c45]
+encoding:
+  codec: H.264
+  tool: FFmpeg
+  source_for_each_variant: original
+  identical_settings_for_both_classes: true
+  encoder_version: null
+  options: null
+
+evaluation:
+  retrain: false
+  frame_count: 32
+  minimum_valid_frames: 16
+  frame_indices: sample_once_per_video
+  video_score: mean_fake_probability_on_valid_frames
+  comparison_set: intersection_across_detectors_and_qualities
+  shared_real_per_quality: true
+  aggregation: equal_weight_per_method
+  threshold:
+    order: [official, independent_source_validation]
+    fixed_per_checkpoint: true
+    target_calibration: false
+    source_cv: StratifiedGroupKFold
+    folds_if_feasible: 5
+    if_unavailable: auc_only
+  f1:
+    positive_label: fake
+    primary_weighting: equal_class_total
+    also_report: observed_prevalence
+
+comparisons:
+  groups: [FS_seen, FS_unseen]
+  subtraction: seen_minus_unseen
+  RQ1:
+    quality: original
+    primary: delta_auc
+    secondary_if_available: delta_f1
+    h0: "delta_auc(original) <= 0"
+    h1: "delta_auc(original) > 0"
+  RQ2:
+    statistic: "delta_auc(c45) - delta_auc(original)"
+    intermediate: c35
+    h0: "gamma <= 0"
+    h1: "gamma > 0"
+  RQ3:
+    quality: original
+    metric: roc_auc
+    order: descending
+    ties: average
+    statistic: "rank_seen - rank_unseen"
+    minimum_comparable_detectors: 2
+    mode: descriptive_only
+inference:
+  questions: [RQ1, RQ2]
+  unit: independent_source_or_subject_cluster
+  preserve: [derivatives, qualities, detector_scores, shared_real_sample]
+  bootstrap_repetitions: 10000
+  replacement: true
+  estimation_ci: 0.95
+  correction: bonferroni
+  family_alpha: 0.05
+  planned_tests: 4
+  per_test_alpha: 0.0125
+  lower_one_sided_confidence: 0.9875
+  reject_if: lower_bound_gt_zero
+  if_clusters_unavailable: descriptive_only

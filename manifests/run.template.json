@@ -1,0 +1,30 @@
+{
+  "run_id": null,
+  "git_revision": null,
+  "config_sha256": null,
+  "method_map_sha256": null,
+  "input_manifest_sha256": null,
+  "dataset_release": null,
+  "access_checked": false,
+  "split_checked": false,
+  "checkpoint_evidence": {},
+  "random_seed": 42,
+  "python_version": null,
+  "packages_lock_sha256": null,
+  "os": null,
+  "cpu": null,
+  "gpu": null,
+  "driver": null,
+  "cuda": null,
+  "ffmpeg_version": null,
+  "encoding_options": {
+    "c35": null,
+    "c45": null
+  },
+  "face_selection": null,
+  "nondeterministic_operations": [],
+  "independent_clusters": null,
+  "exclusions_by_reason": {},
+  "deviations": [],
+  "started_utc": null
+}

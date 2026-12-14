@@ -1,0 +1,67 @@
+checkpoint_id,method,folder,category,proposed_group,verification,target_fake_per_quality,basis,method_reference
+A1,Celeb-DF,Celeb-DF,FS,excluded,excluded,0,Metode induk tidak masuk 21 metode uji GF. Jumlah acuan dan irisan partisi perlu verifikasi terpisah.,https://github.com/yuezunli/celeb-deepfakeforensics
+A1,SimSwap,SimSwap,FS,FS_seen,pending,200,"DF40 Tabel 2, FS nomor 3. Padanan pada tingkat metode.",https://github.com/neuralchen/SimSwap
+A1,InSwapper,InSwapper,FS,FS_seen,pending,200,"DF40 Tabel 2, FS nomor 4. Padanan pada tingkat metode.",https://github.com/haofanwang/inswapper
+A1,HifiFace,HifiFace,FS,FS_unseen,pending,200,Tidak tercantum sebagai metode latih FS(FF) DF40 pada Tabel 2. Status bergantung pada kelengkapan riwayat pelatihan detektor.,https://github.com/maum-ai/hififace
+A1,GHOST,GHOST,FS,FS_unseen,pending,200,Tidak tercantum sebagai metode latih FS(FF) DF40 pada Tabel 2. Status bergantung pada kelengkapan riwayat pelatihan detektor.,https://github.com/ai-forever/ghost
+A1,UniFace,UniFace,FS,FS_seen,pending,200,"DF40 Tabel 2, FS nomor 6. Padanan pada tingkat metode.",https://github.com/xc-csc101/UniFace
+A1,MobileFaceSwap,MobileFaceSwap,FS,FS_seen,pending,200,"DF40 Tabel 2, FS nomor 7. Tabel menulis MobileSwap, uraian hlm. 23 menyebut MobileFaceSwap.",https://github.com/Seanseattle/MobileFaceSwap
+A1,BlendFace,BlendFace,FS,FS_seen,pending,200,"DF40 Tabel 2, FS nomor 5. Padanan pada tingkat metode.",https://github.com/mapooon/BlendFace
+A1,DaGAN,DaGAN,FR,FR_unseen,pending,200,Tidak tercantum sebagai metode latih FS(FF) DF40 pada Tabel 2. Status bergantung pada kelengkapan riwayat pelatihan detektor.,https://github.com/harlanhong/CVPR2022-DaGAN
+A1,TPSMM,TPSMM,FR,FR_unseen,pending,200,Tidak tercantum sebagai metode latih FS(FF) DF40 pada Tabel 2. Status bergantung pada kelengkapan riwayat pelatihan detektor.,https://github.com/yoyo-nb/Thin-Plate-Spline-Motion-Model
+A1,MCNET,MCNET,FR,FR_unseen,pending,200,Tidak tercantum sebagai metode latih FS(FF) DF40 pada Tabel 2. Status bergantung pada kelengkapan riwayat pelatihan detektor.,https://github.com/harlanhong/ICCV2023-MCNET
+A1,HyperReenact,HyperReenact,FR,FR_unseen,pending,200,Tidak tercantum sebagai metode latih FS(FF) DF40 pada Tabel 2. Status bergantung pada kelengkapan riwayat pelatihan detektor.,https://github.com/StelaBou/HyperReenact
+A1,LIA,LIA,FR,FR_unseen,pending,200,Tidak tercantum sebagai metode latih FS(FF) DF40 pada Tabel 2. Status bergantung pada kelengkapan riwayat pelatihan detektor.,https://github.com/wyhsirius/LIA
+A1,FSRT,FSRT,FR,FR_unseen,pending,200,Tidak tercantum sebagai metode latih FS(FF) DF40 pada Tabel 2. Status bergantung pada kelengkapan riwayat pelatihan detektor.,https://github.com/andrerochow/fsrt
+A1,LivePortrait,LivePortrait,FR,FR_unseen,pending,200,Tidak tercantum sebagai metode latih FS(FF) DF40 pada Tabel 2. Status bergantung pada kelengkapan riwayat pelatihan detektor.,https://github.com/KwaiVGI/LivePortrait
+A1,SadTalker,SadTalker,TF,TF_unseen,pending,300,Tidak tercantum sebagai metode latih FS(FF) DF40 pada Tabel 2. Status bergantung pada kelengkapan riwayat pelatihan detektor.,https://github.com/OpenTalker/SadTalker
+A1,IP-LAP,IP_LAP,TF,TF_unseen,pending,300,Tidak tercantum sebagai metode latih FS(FF) DF40 pada Tabel 2. Status bergantung pada kelengkapan riwayat pelatihan detektor.,https://github.com/Weizhi-Zhong/IP_LAP
+A1,AniTalker,AniTalker,TF,TF_unseen,pending,300,Tidak tercantum sebagai metode latih FS(FF) DF40 pada Tabel 2. Status bergantung pada kelengkapan riwayat pelatihan detektor.,https://github.com/X-LANCE/AniTalker
+A1,EDTalk,EDTalk,TF,TF_unseen,pending,300,Tidak tercantum sebagai metode latih FS(FF) DF40 pada Tabel 2. Status bergantung pada kelengkapan riwayat pelatihan detektor.,https://github.com/tanshuai0219/EDTalk
+A1,Real3D-Portrait,Real3DPortrait,TF,TF_unseen,pending,300,Tidak tercantum sebagai metode latih FS(FF) DF40 pada Tabel 2. Status bergantung pada kelengkapan riwayat pelatihan detektor.,https://github.com/yerfor/Real3DPortrait
+A1,EchoMimic,EchoMimic,TF,TF_unseen,pending,300,Tidak tercantum sebagai metode latih FS(FF) DF40 pada Tabel 2. Status bergantung pada kelengkapan riwayat pelatihan detektor.,https://github.com/antgroup/echomimic
+A1,FLOAT,FLOAT,TF,TF_unseen,pending,300,Tidak tercantum sebagai metode latih FS(FF) DF40 pada Tabel 2. Status bergantung pada kelengkapan riwayat pelatihan detektor.,https://github.com/deepbrainai-research/float
+A2,Celeb-DF,Celeb-DF,FS,excluded,excluded,0,Metode induk tidak masuk 21 metode uji GF. Jumlah acuan dan irisan partisi perlu verifikasi terpisah.,https://github.com/yuezunli/celeb-deepfakeforensics
+A2,SimSwap,SimSwap,FS,FS_seen,pending,200,"DF40 Tabel 2, FS nomor 3. Padanan pada tingkat metode.",https://github.com/neuralchen/SimSwap
+A2,InSwapper,InSwapper,FS,FS_seen,pending,200,"DF40 Tabel 2, FS nomor 4. Padanan pada tingkat metode.",https://github.com/haofanwang/inswapper
+A2,HifiFace,HifiFace,FS,FS_unseen,pending,200,Tidak tercantum sebagai metode latih FS(FF) DF40 pada Tabel 2. Status bergantung pada kelengkapan riwayat pelatihan detektor.,https://github.com/maum-ai/hififace
+A2,GHOST,GHOST,FS,FS_unseen,pending,200,Tidak tercantum sebagai metode latih FS(FF) DF40 pada Tabel 2. Status bergantung pada kelengkapan riwayat pelatihan detektor.,https://github.com/ai-forever/ghost
+A2,UniFace,UniFace,FS,FS_seen,pending,200,"DF40 Tabel 2, FS nomor 6. Padanan pada tingkat metode.",https://github.com/xc-csc101/UniFace
+A2,MobileFaceSwap,MobileFaceSwap,FS,FS_seen,pending,200,"DF40 Tabel 2, FS nomor 7. Tabel menulis MobileSwap, uraian hlm. 23 menyebut MobileFaceSwap.",https://github.com/Seanseattle/MobileFaceSwap
+A2,BlendFace,BlendFace,FS,FS_seen,pending,200,"DF40 Tabel 2, FS nomor 5. Padanan pada tingkat metode.",https://github.com/mapooon/BlendFace
+A2,DaGAN,DaGAN,FR,FR_unseen,pending,200,Tidak tercantum sebagai metode latih FS(FF) DF40 pada Tabel 2. Status bergantung pada kelengkapan riwayat pelatihan detektor.,https://github.com/harlanhong/CVPR2022-DaGAN
+A2,TPSMM,TPSMM,FR,FR_unseen,pending,200,Tidak tercantum sebagai metode latih FS(FF) DF40 pada Tabel 2. Status bergantung pada kelengkapan riwayat pelatihan detektor.,https://github.com/yoyo-nb/Thin-Plate-Spline-Motion-Model
+A2,MCNET,MCNET,FR,FR_unseen,pending,200,Tidak tercantum sebagai metode latih FS(FF) DF40 pada Tabel 2. Status bergantung pada kelengkapan riwayat pelatihan detektor.,https://github.com/harlanhong/ICCV2023-MCNET
+A2,HyperReenact,HyperReenact,FR,FR_unseen,pending,200,Tidak tercantum sebagai metode latih FS(FF) DF40 pada Tabel 2. Status bergantung pada kelengkapan riwayat pelatihan detektor.,https://github.com/StelaBou/HyperReenact
+A2,LIA,LIA,FR,FR_unseen,pending,200,Tidak tercantum sebagai metode latih FS(FF) DF40 pada Tabel 2. Status bergantung pada kelengkapan riwayat pelatihan detektor.,https://github.com/wyhsirius/LIA
+A2,FSRT,FSRT,FR,FR_unseen,pending,200,Tidak tercantum sebagai metode latih FS(FF) DF40 pada Tabel 2. Status bergantung pada kelengkapan riwayat pelatihan detektor.,https://github.com/andrerochow/fsrt
+A2,LivePortrait,LivePortrait,FR,FR_unseen,pending,200,Tidak tercantum sebagai metode latih FS(FF) DF40 pada Tabel 2. Status bergantung pada kelengkapan riwayat pelatihan detektor.,https://github.com/KwaiVGI/LivePortrait
+A2,SadTalker,SadTalker,TF,TF_unseen,pending,300,Tidak tercantum sebagai metode latih FS(FF) DF40 pada Tabel 2. Status bergantung pada kelengkapan riwayat pelatihan detektor.,https://github.com/OpenTalker/SadTalker
+A2,IP-LAP,IP_LAP,TF,TF_unseen,pending,300,Tidak tercantum sebagai metode latih FS(FF) DF40 pada Tabel 2. Status bergantung pada kelengkapan riwayat pelatihan detektor.,https://github.com/Weizhi-Zhong/IP_LAP
+A2,AniTalker,AniTalker,TF,TF_unseen,pending,300,Tidak tercantum sebagai metode latih FS(FF) DF40 pada Tabel 2. Status bergantung pada kelengkapan riwayat pelatihan detektor.,https://github.com/X-LANCE/AniTalker
+A2,EDTalk,EDTalk,TF,TF_unseen,pending,300,Tidak tercantum sebagai metode latih FS(FF) DF40 pada Tabel 2. Status bergantung pada kelengkapan riwayat pelatihan detektor.,https://github.com/tanshuai0219/EDTalk
+A2,Real3D-Portrait,Real3DPortrait,TF,TF_unseen,pending,300,Tidak tercantum sebagai metode latih FS(FF) DF40 pada Tabel 2. Status bergantung pada kelengkapan riwayat pelatihan detektor.,https://github.com/yerfor/Real3DPortrait
+A2,EchoMimic,EchoMimic,TF,TF_unseen,pending,300,Tidak tercantum sebagai metode latih FS(FF) DF40 pada Tabel 2. Status bergantung pada kelengkapan riwayat pelatihan detektor.,https://github.com/antgroup/echomimic
+A2,FLOAT,FLOAT,TF,TF_unseen,pending,300,Tidak tercantum sebagai metode latih FS(FF) DF40 pada Tabel 2. Status bergantung pada kelengkapan riwayat pelatihan detektor.,https://github.com/deepbrainai-research/float
+B1,Celeb-DF,Celeb-DF,FS,excluded,excluded,0,Metode induk tidak masuk 21 metode uji GF. Jumlah acuan dan irisan partisi perlu verifikasi terpisah.,https://github.com/yuezunli/celeb-deepfakeforensics
+B1,SimSwap,SimSwap,FS,FS_seen,pending,200,"DF40 protokol 4 melatih detektor hanya pada SimSwap domain FF, sesuai README.",https://github.com/neuralchen/SimSwap
+B1,InSwapper,InSwapper,FS,FS_unseen,pending,200,"DF40 protokol 4 melatih detektor hanya pada SimSwap domain FF, sesuai README.",https://github.com/haofanwang/inswapper
+B1,HifiFace,HifiFace,FS,FS_unseen,pending,200,"DF40 protokol 4 melatih detektor hanya pada SimSwap domain FF, sesuai README.",https://github.com/maum-ai/hififace
+B1,GHOST,GHOST,FS,FS_unseen,pending,200,"DF40 protokol 4 melatih detektor hanya pada SimSwap domain FF, sesuai README.",https://github.com/ai-forever/ghost
+B1,UniFace,UniFace,FS,FS_unseen,pending,200,"DF40 protokol 4 melatih detektor hanya pada SimSwap domain FF, sesuai README.",https://github.com/xc-csc101/UniFace
+B1,MobileFaceSwap,MobileFaceSwap,FS,FS_unseen,pending,200,"DF40 protokol 4 melatih detektor hanya pada SimSwap domain FF, sesuai README.",https://github.com/Seanseattle/MobileFaceSwap
+B1,BlendFace,BlendFace,FS,FS_unseen,pending,200,"DF40 protokol 4 melatih detektor hanya pada SimSwap domain FF, sesuai README.",https://github.com/mapooon/BlendFace
+B1,DaGAN,DaGAN,FR,FR_unseen,pending,200,"DF40 protokol 4 melatih detektor hanya pada SimSwap domain FF, sesuai README.",https://github.com/harlanhong/CVPR2022-DaGAN
+B1,TPSMM,TPSMM,FR,FR_unseen,pending,200,"DF40 protokol 4 melatih detektor hanya pada SimSwap domain FF, sesuai README.",https://github.com/yoyo-nb/Thin-Plate-Spline-Motion-Model
+B1,MCNET,MCNET,FR,FR_unseen,pending,200,"DF40 protokol 4 melatih detektor hanya pada SimSwap domain FF, sesuai README.",https://github.com/harlanhong/ICCV2023-MCNET
+B1,HyperReenact,HyperReenact,FR,FR_unseen,pending,200,"DF40 protokol 4 melatih detektor hanya pada SimSwap domain FF, sesuai README.",https://github.com/StelaBou/HyperReenact
+B1,LIA,LIA,FR,FR_unseen,pending,200,"DF40 protokol 4 melatih detektor hanya pada SimSwap domain FF, sesuai README.",https://github.com/wyhsirius/LIA
+B1,FSRT,FSRT,FR,FR_unseen,pending,200,"DF40 protokol 4 melatih detektor hanya pada SimSwap domain FF, sesuai README.",https://github.com/andrerochow/fsrt
+B1,LivePortrait,LivePortrait,FR,FR_unseen,pending,200,"DF40 protokol 4 melatih detektor hanya pada SimSwap domain FF, sesuai README.",https://github.com/KwaiVGI/LivePortrait
+B1,SadTalker,SadTalker,TF,TF_unseen,pending,300,"DF40 protokol 4 melatih detektor hanya pada SimSwap domain FF, sesuai README.",https://github.com/OpenTalker/SadTalker
+B1,IP-LAP,IP_LAP,TF,TF_unseen,pending,300,"DF40 protokol 4 melatih detektor hanya pada SimSwap domain FF, sesuai README.",https://github.com/Weizhi-Zhong/IP_LAP
+B1,AniTalker,AniTalker,TF,TF_unseen,pending,300,"DF40 protokol 4 melatih detektor hanya pada SimSwap domain FF, sesuai README.",https://github.com/X-LANCE/AniTalker
+B1,EDTalk,EDTalk,TF,TF_unseen,pending,300,"DF40 protokol 4 melatih detektor hanya pada SimSwap domain FF, sesuai README.",https://github.com/tanshuai0219/EDTalk
+B1,Real3D-Portrait,Real3DPortrait,TF,TF_unseen,pending,300,"DF40 protokol 4 melatih detektor hanya pada SimSwap domain FF, sesuai README.",https://github.com/yerfor/Real3DPortrait
+B1,EchoMimic,EchoMimic,TF,TF_unseen,pending,300,"DF40 protokol 4 melatih detektor hanya pada SimSwap domain FF, sesuai README.",https://github.com/antgroup/echomimic
+B1,FLOAT,FLOAT,TF,TF_unseen,pending,300,"DF40 protokol 4 melatih detektor hanya pada SimSwap domain FF, sesuai README.",https://github.com/deepbrainai-research/float
